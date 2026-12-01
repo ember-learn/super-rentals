@@ -1,17 +1,10 @@
-import { useLegacyStore } from '@warp-drive/legacy';
+import { useRecommendedStore } from '@warp-drive/core';
 import { JSONAPICache } from '@warp-drive/json-api';
-import { JsonSuffixHandler } from 'super-rentals/utils/handlers';
+import { RentalSchema } from 'super-rentals/schemas/rental';
 
-const Store = useLegacyStore({
-  linksMode: false,
+const Store = useRecommendedStore({
   cache: JSONAPICache,
-  handlers: [
-    // -- your handlers here
-    JsonSuffixHandler
-  ],
-  schemas: [
-    // -- your schemas here
-  ],
+  schemas: [RentalSchema],
 });
 
 export default Store;

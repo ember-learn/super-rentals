@@ -2,6 +2,7 @@ import Jumbo from 'super-rentals/components/jumbo';
 import RentalImage from 'super-rentals/components/rental/image';
 import Map from 'super-rentals/components/map';
 import ShareButton from 'super-rentals/components/share-button';
+import { rentalCategoryType } from 'super-rentals/utils/rental-category-type';
 
 <template>
   <Jumbo>
@@ -29,7 +30,7 @@ import ShareButton from 'super-rentals/components/share-button';
         <span>Owner:</span> {{@rental.owner}}
       </div>
       <div class="detail type">
-        <span>Type:</span> {{@rental.type}} – {{@rental.category}}
+        <span>Type:</span> {{rentalCategoryType @rental}} – {{@rental.category}}
       </div>
       <div class="detail location">
         <span>Location:</span> {{@rental.city}}
