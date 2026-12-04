@@ -19,7 +19,6 @@ module('Integration | Component | rental', function (hooks) {
           lng: -122.4194,
         },
         category: 'Estate',
-        type: 'Standalone',
         bedrooms: 15,
         image:
           'https://upload.wikimedia.org/wikipedia/commons/c/cb/Crane_estate_(5).jpg',

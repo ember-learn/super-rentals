@@ -1,6 +1,7 @@
 import RentalImage from 'super-rentals/components/rental/image';
 import Map from 'super-rentals/components/map';
 import { LinkTo } from '@ember/routing';
+import { rentalCategoryType } from 'super-rentals/utils/rental-category-type';
 
 <template>
   <article class="rental">
@@ -18,7 +19,7 @@ import { LinkTo } from '@ember/routing';
         <span>Owner:</span> {{@rental.owner}}
       </div>
       <div class="detail type">
-        <span>Type:</span> {{@rental.type}}
+        <span>Type:</span> {{rentalCategoryType @rental}}
       </div>
       <div class="detail location">
         <span>Location:</span> {{@rental.city}}
