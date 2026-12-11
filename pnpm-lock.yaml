@@ -71,9 +71,6 @@ importers:
       '@warp-drive/json-api':
         specifier: ~5.8.2
         version: 5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
-      '@warp-drive/legacy':
-        specifier: ~5.8.2
-        version: 5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(@warp-drive/utilities@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
       '@warp-drive/utilities':
         specifier: ~5.8.2
         version: 5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
@@ -816,9 +813,6 @@ packages:
 
   '@ember/app-blueprint@7.4.1':
     resolution: {integrity: sha512-wwEdPUuCb9j1CsfWynWG7RGMxOfaCbC8KVjJyvcDY+EeDC2JcSFtE5ftJlSInv8fv4M0SjZYacGG7oJK3cLXYw==}
-
-  '@ember/edition-utils@1.2.0':
-    resolution: {integrity: sha512-VmVq/8saCaPdesQmftPqbFtxJWrzxNGSQ+e8x8LLe3Hjm36pJ04Q8LeORGZkAeOhldoUX9seLGmSaHeXkIqoog==}
 
   '@ember/optional-features@3.0.0':
     resolution: {integrity: sha512-HMQqZoBb16I4NyHfQglIYjopSG6folcEJah2WPa0FuolWRA/8cS5ozQmFK5BQx7cijTQJxj6viLpQK9KrXuYdw==}
@@ -1573,12 +1567,6 @@ packages:
     resolution: {integrity: sha512-YHT9FfjAfYVms85PO0P7kccri75USDQZb0x9pjfuJPRsLosh0YdZEiEfSmQwxMPche5Bs3CqtiUVq9v9JmTAow==}
     peerDependencies:
       '@warp-drive/core': 5.8.2
-
-  '@warp-drive/legacy@5.8.2':
-    resolution: {integrity: sha512-WFS9I+ZR+ZaB53bakc4SQj8tUDBFGzA1JqPShhG31bNfecUuveWgGOi9fA2hhfB/hbuTGRe2afp7CaafeqiR4w==}
-    peerDependencies:
-      '@warp-drive/core': 5.8.2
-      '@warp-drive/utilities': 5.8.2
 
   '@warp-drive/utilities@5.8.2':
     resolution: {integrity: sha512-AK0cf0ClOwxyr/EjqCrK4iLNRP+GVf73SSBycXhK05/FkiQBD8lowjV/w1Yp5ZTykFNQ5HWk3Eg613rS3Og8Hw==}
@@ -2533,9 +2521,6 @@ packages:
 
   ember-cli-string-utils@1.1.0:
     resolution: {integrity: sha512-PlJt4fUDyBrC/0X+4cOpaGCiMawaaB//qD85AXmDRikxhxVzfVdpuoec02HSiTGTTB85qCIzWBIh8lDOiMyyFg==}
-
-  ember-cli-test-info@1.0.0:
-    resolution: {integrity: sha512-dEVTIpmUfCzweC97NGf6p7L6XKBwV2GmSM4elmzKvkttEp5P7AvGA9uGyN4GqFq+RwhW+2b0I2qlX00w+skm+A==}
 
   ember-cli-typescript-blueprint-polyfill@0.1.0:
     resolution: {integrity: sha512-g0weUTOnHmPGqVZzkQTl3Nbk9fzEdFkEXydCs5mT1qBjXh8eQ6VlmjjGD5/998UXKuA0pLSCVVMbSp/linLzGA==}
@@ -6066,8 +6051,6 @@ snapshots:
       lodash: 4.18.1
       walk-sync: 4.0.2
 
-  '@ember/edition-utils@1.2.0': {}
-
   '@ember/optional-features@3.0.0(@types/node@26.6.12)(supports-color@10.2.2)':
     dependencies:
       ember-cli-version-checker: 5.1.2(supports-color@10.2.2)
@@ -6876,20 +6859,6 @@ snapshots:
       '@warp-drive/core': 5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2)
       fuse.js: 7.1.0
       json-to-ast: 2.1.0
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@glint/template'
-      - supports-color
-
-  '@warp-drive/legacy@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(@warp-drive/utilities@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)':
-    dependencies:
-      '@ember/edition-utils': 1.2.0
-      '@embroider/macros': 1.21.4(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2)
-      '@warp-drive/core': 5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2)
-      '@warp-drive/utilities': 5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(@warp-drive/core@5.8.2(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
-      ember-cli-string-utils: 1.1.0
-      ember-cli-test-info: 1.0.0
-      inflection: 3.0.2
     transitivePeerDependencies:
       - '@babel/core'
       - '@glint/template'
@@ -7909,10 +7878,6 @@ snapshots:
       - supports-color
 
   ember-cli-string-utils@1.1.0: {}
-
-  ember-cli-test-info@1.0.0:
-    dependencies:
-      ember-cli-string-utils: 1.1.0
 
   ember-cli-typescript-blueprint-polyfill@0.1.0(supports-color@10.2.2):
     dependencies:
